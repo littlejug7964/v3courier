@@ -1,0 +1,16 @@
+# Built binaries
+/v3courier
+/mognetgo
+*.exe
+
+# Runtime data
+*.db
+*.db-shm
+*.db-wal
+captures/
+
+# Certificates and keys stay out of the repository
+*.pem
+*.key
+*.der
+!**/testdata/**
