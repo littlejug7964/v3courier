@@ -14,7 +14,7 @@ ports that need it.
 
 ```sh
 # Relay DS connections to a plaintext backend (PROXY v1 header optional)
-v3courier serve -listen :54927,:1004 -backend mognet:9000 \
+v3courier serve -listen :54927 -backend mognet:9000 \
     -cert technet-001.der -key mognet_key.pem -proxy-protocol
 
 # Pinned-CA titles: append your key to a genuine CA-signed certificate

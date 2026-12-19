@@ -2,7 +2,7 @@
 // plaintext game server, and builds and checks the certificates DS titles
 // will accept.
 //
-//	v3courier serve       -backend host:port -cert cert.der -key key.pem [-listen :54927,:1004]
+//	v3courier serve       -backend host:port -cert cert.der -key key.pem [-listen :54927]
 //	v3courier cert build  -genuine leaf.der -key key.pem -out cert.der [-generate-key]
 //	v3courier cert verify -cert cert.der -ca root.pem [-name host] [-key key.pem]
 //	v3courier probe       -addr host:port -ca root.pem [-name host] [-send-hex ...]

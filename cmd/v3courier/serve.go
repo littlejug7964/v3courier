@@ -16,7 +16,7 @@ import (
 
 func runServe(ctx context.Context, args []string, stderr io.Writer) error {
 	fs := newFlagSet("serve", stderr)
-	listen := fs.String("listen", ":54927,:1004", "comma-separated listen addresses")
+	listen := fs.String("listen", ":54927", "comma-separated listen addresses")
 	backend := fs.String("backend", "", "plaintext backend host:port (required)")
 	certFiles := fs.String("cert", "", "certificate chain, leaf first: comma-separated PEM or DER files (required)")
 	keyFile := fs.String("key", "", "RSA private key, PEM or DER (required)")
